@@ -1,0 +1,52 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    text-align:center;
+}
+video{
+    border: 2px solid #333;
+    width: 640px;
+    height: 480px;
+}
+.controls{
+    margin-top:10px;
+}
+
+.controls input{
+    padding: 5px;
+    width: 100px;
+}
+
+.controls button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#photos{
+    display:flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.photo{
+    margin:10px;
+    position: relative;
+}
+
+.photo img{
+    width: 160px;
+    height:120px;
+    border: 2px solid #333;
+}
+
+.photo button{
+    position: absolute;
+    bottom: 5px;
+    left: 27.5%;
+    padding: 5px;
+    cursor: pointer;
+}
